@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper as below."
+title: "Tracing the Hijack Is Not Enough: Separating Injection Origin from Operator Direction in Compromised AI Agents"
+authors:
+  - family-names: Potter
+    given-names: Thomas
+    affiliation: "PriorityLex"
+  - family-names: Yousaf
+    given-names: "Muhammad Bilal"
+    affiliation: "Independent Researcher"
+  - family-names: Zhu
+    given-names: Youwen
+    affiliation: "Independent Researcher"
+repository-code: "https://github.com/tpotter-prioritylex/tracing-the-hijack"
+keywords:
+  - AI agents
+  - prompt injection
+  - incident attribution
+  - human oversight
+  - LLM judges
