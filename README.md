@@ -35,6 +35,10 @@ Operator responses are scripted, the AgentDrift runs are synthetic, and the reco
 
 This repository holds the submitted paper, unchanged, and its Figure 3. The code, the incident data and the Approval Evidence Checker are not included. They will follow once Apart Research completes its infohazard review.
 
+## Related work
+
+[Crash-Reporting Laws, No Crash Investigators](https://github.com/tpotter-prioritylex/crash-reporting-without-crash-investigators) makes the policy case for an independent body that investigates AI agent incidents. This paper tests one question such a body would face: what an operator's approval record does and does not show.
+
 ## Author contributions
 
 Thomas Potter designed the study, the rubric and the legal frame, ran the experiments and led the writing. Youwen Zhu developed the Approval Evidence Checker and proposed the balanced-subsampling check. Muhammad Bilal Yousaf coded incidents for a check of the labels, blind to the answer key, and independently reproduced the checker's results.
